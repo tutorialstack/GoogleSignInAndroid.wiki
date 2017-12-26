@@ -1,5 +1,3 @@
-## Welcome to the GoogleSignInAndroid wiki!
-
 # Integrating Google Sign-In Android App
 First we need to download the google play services in Android SDK manager.
 
@@ -21,5 +19,7 @@ Enter <strong>SHA1 key</strong> which you saved from Android studio <strong>Run 
 Now Click on <strong>enable google Sign-In</strong> button and click on <strong>Generate Configuration</strong> Files button.
 
 After downloading, copy the google-services.json to the <strong>app/</strong> or <strong>mobile/ module directory</strong> in your Android project.
+
+[Read More](http://tutorialstack.in/integrating-google-sign-in-android-app/)
 
 
