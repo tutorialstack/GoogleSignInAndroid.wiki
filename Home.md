@@ -20,6 +20,6 @@ Now Click on <strong>enable google Sign-In</strong> button and click on <strong>
 
 After downloading, copy the google-services.json to the <strong>app/</strong> or <strong>mobile/ module directory</strong> in your Android project.
 
-[Read More](http://tutorialstack.in/integrating-google-sign-in-android-app/)
+[Read More...](http://tutorialstack.in/integrating-google-sign-in-android-app/)
 
 
